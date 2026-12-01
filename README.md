@@ -41,7 +41,7 @@ classDiagram
         -date _start_date
         -int _initial_days
         -List~Extension~ _extensions
-        -date _closed_on
+        -Optional~date~ _closed_on
         +__init__(patient, start_date, days)
         +extend(days: int) Extension
         +close(on_date: date) None
